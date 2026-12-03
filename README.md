@@ -54,5 +54,23 @@ make
 
 The report will be saved as reports/report.html.
 
-To change the number of players in the ranking chart, edit
-top_n in config.yml and run make again.
+## Customize the report
+
+To change the number of quarterbacks displayed in the ranking chart,
+edit `top_n` in `config.yml`. The default value is 10.
+
+For example, to display the top 5 quarterbacks:
+
+```yaml
+default:
+  top_n: 5
+```
+
+Then rebuild the report:
+
+```bash
+make
+```
+
+Open `reports/report.html` to view the updated report.
+Both the ranking chart and the corresponding report text will update automatically.
