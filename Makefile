@@ -1,6 +1,9 @@
-.PHONY: all preview
+.PHONY: all preview install
 
 all: reports/report.html
+
+install:
+	Rscript -e "renv::restore(prompt = FALSE)"
 
 output/tables/yujing_summary.csv: data/nfl_leaders.csv R/yujing_summary.R
 	mkdir -p output/tables

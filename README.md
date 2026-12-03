@@ -48,7 +48,7 @@ for passing yards; the second represents yards lost to sacks.
 Run these commands from the project folder:
 
 ```bash
-Rscript -e 'renv::restore()'
+make install
 make
 ```
 
